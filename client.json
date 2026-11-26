@@ -1,0 +1,17 @@
+{
+  "client_id": "https://cdn.jsdelivr.net/gh/183600/cm5533@main/client.json",
+  "client_name": "probe5533",
+  "redirect_uris": [
+    "http://localhost:8777/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token",
+    "password"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "openid profile email"
+}
